@@ -1,1 +1,2 @@
 # scool-web
+Bright Future School Website is a clean and modern responsive school website made using HTML and CSS. It includes a beautiful home page, about section, facilities section, admission form, and contact details. This website is designed to look professional, easy to use, and suitable for any school to promote education services online.
